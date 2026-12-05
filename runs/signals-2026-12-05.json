@@ -640,5 +640,47 @@
     "traded": false,
     "instance": "MSFT|morning_star|2026-12-04T20:45:00Z",
     "skipped": "market_closed"
+  },
+  {
+    "symbol": "BTC/USD",
+    "pattern": "bearish_pin_bar",
+    "strength": 0.84,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "trends_aligned",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "downtrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 44256.4245,
+    "traded": false,
+    "instance": "BTC/USD|bearish_pin_bar|2026-12-05T18:00:00Z",
+    "exit_plpc": -43.2,
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "ETH/USD",
+    "pattern": "evening_star",
+    "strength": 1.13,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "trends_aligned",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "downtrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 1345.5125,
+    "traded": false,
+    "instance": "ETH/USD|evening_star|2026-12-05T18:00:00Z",
+    "exit_plpc": -45.34,
+    "skipped": "no_position"
   }
 ]
