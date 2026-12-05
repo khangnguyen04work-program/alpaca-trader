@@ -1803,5 +1803,24 @@
     "traded": false,
     "instance": "MSFT|morning_star|2026-12-04T20:45:00Z",
     "skipped": "market_closed"
+  },
+  {
+    "symbol": "BTC/USD",
+    "pattern": "bearish_inside_bar",
+    "strength": 0.26,
+    "confluence": 3,
+    "factors": [
+      "htf_downtrend",
+      "trends_aligned",
+      "trend_aligned"
+    ],
+    "trend_dir": "downtrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 44058.696,
+    "traded": false,
+    "instance": "BTC/USD|bearish_inside_bar|2026-12-05T01:15:00Z",
+    "exit_plpc": -43.56,
+    "skipped": "no_position"
   }
 ]
