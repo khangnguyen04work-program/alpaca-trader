@@ -710,5 +710,66 @@
     "instance": "ETH/USD|bearish_inside_bar|2026-12-12T08:30:00Z",
     "exit_plpc": -39.94,
     "skipped": "no_position"
+  },
+  {
+    "symbol": "BTC/USD",
+    "pattern": "bullish_pin_bar",
+    "strength": 1.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 47715.15,
+    "traded": false,
+    "instance": "BTC/USD|bullish_pin_bar|2026-12-13T00:30:00Z",
+    "skipped": "htf_misaligned"
+  },
+  {
+    "symbol": "BTC/USD",
+    "pattern": "bearish_pin_bar",
+    "strength": 1.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 47714.807,
+    "traded": false,
+    "instance": "BTC/USD|bearish_pin_bar|2026-12-13T00:45:00Z",
+    "exit_plpc": -37.66,
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "ETH/USD",
+    "pattern": "bullish_pin_bar",
+    "strength": 1.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 1463.8,
+    "traded": false,
+    "instance": "ETH/USD|bullish_pin_bar|2026-12-13T01:00:00Z",
+    "skipped": "htf_misaligned"
   }
 ]
