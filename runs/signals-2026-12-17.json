@@ -977,5 +977,154 @@
     "traded": false,
     "instance": "MSFT|bearish_inside_bar|2026-12-17T17:45:00Z",
     "skipped": "no_position"
+  },
+  {
+    "symbol": "SPY",
+    "pattern": "bullish_pin_bar",
+    "strength": 1.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 715.345,
+    "traded": true,
+    "instance": "SPY|bullish_pin_bar|2026-12-17T17:15:00Z",
+    "confidence_mult": 3.0,
+    "risk_amount": 357.83,
+    "rrr": 0.82,
+    "qty": "1",
+    "order_id": "fbb60f7b-b6fd-4241-9369-1baff67faebc",
+    "order_status": "pending_new"
+  },
+  {
+    "symbol": "NVDA",
+    "pattern": "morning_star",
+    "strength": 2.0,
+    "confluence": 3,
+    "factors": [
+      "htf_downtrend",
+      "near_8ma",
+      "trend_aligned"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 136.445,
+    "traded": true,
+    "instance": "NVDA|morning_star|2026-12-17T17:45:00Z",
+    "confidence_mult": 3.0,
+    "risk_amount": 250.26,
+    "rrr": 0.68,
+    "qty": "1",
+    "order_id": "410f87fb-0b2c-479e-aea2-90accdc96d5a",
+    "order_status": "pending_new"
+  },
+  {
+    "symbol": "AAPL",
+    "pattern": "morning_star",
+    "strength": 2.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 329.81,
+    "traded": false,
+    "instance": "AAPL|morning_star|2026-12-17T18:00:00Z",
+    "confidence_mult": 3.0,
+    "risk_amount": 229.69,
+    "rrr": 0.68,
+    "qty": "1",
+    "skipped": "daily_cap"
+  },
+  {
+    "symbol": "GOOG",
+    "pattern": "bearish_pin_bar",
+    "strength": 0.83,
+    "confluence": 3,
+    "factors": [
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "ranging",
+    "regime": "ranging",
+    "price": 274.14,
+    "traded": false,
+    "instance": "GOOG|bearish_pin_bar|2026-12-17T17:00:00Z",
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "GOOG",
+    "pattern": "bearish_pin_bar",
+    "strength": 1.0,
+    "confluence": 3,
+    "factors": [
+      "near_support_resistance",
+      "near_8ma",
+      "countertrend_reversal"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "ranging",
+    "regime": "ranging",
+    "price": 273.69,
+    "traded": false,
+    "instance": "GOOG|bearish_pin_bar|2026-12-17T17:30:00Z",
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "GOOG",
+    "pattern": "bearish_pin_bar",
+    "strength": 0.94,
+    "confluence": 3,
+    "factors": [
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "ranging",
+    "regime": "ranging",
+    "price": 273.865,
+    "traded": false,
+    "instance": "GOOG|bearish_pin_bar|2026-12-17T17:45:00Z",
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "GOOG",
+    "pattern": "morning_star",
+    "strength": 2.0,
+    "confluence": 3,
+    "factors": [
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "ranging",
+    "regime": "ranging",
+    "price": 274.26,
+    "traded": true,
+    "instance": "GOOG|morning_star|2026-12-17T18:00:00Z",
+    "confidence_mult": 3.0,
+    "risk_amount": 229.69,
+    "rrr": 0.88,
+    "qty": "1",
+    "order_id": "30779091-7ed6-499b-b789-eb1892b7e3d0",
+    "order_status": "pending_new"
   }
 ]
