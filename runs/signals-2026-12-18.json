@@ -1338,5 +1338,103 @@
     "traded": false,
     "instance": "ETH/USD|bullish_pin_bar|2026-12-18T23:15:00Z",
     "skipped": "htf_misaligned"
+  },
+  {
+    "symbol": "BTC/USD",
+    "pattern": "bearish_inside_bar",
+    "strength": 0.68,
+    "confluence": 4,
+    "factors": [
+      "htf_downtrend",
+      "near_8ma",
+      "countertrend_reversal",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 46979.404,
+    "traded": false,
+    "instance": "BTC/USD|bearish_inside_bar|2026-12-19T01:45:00Z",
+    "exit_plpc": -38.83,
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "ETH/USD",
+    "pattern": "morning_star",
+    "strength": 2.0,
+    "confluence": 3,
+    "factors": [
+      "htf_downtrend",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 1555.55,
+    "traded": false,
+    "instance": "ETH/USD|morning_star|2026-12-19T01:15:00Z",
+    "skipped": "htf_misaligned"
+  },
+  {
+    "symbol": "ETH/USD",
+    "pattern": "bearish_inside_bar",
+    "strength": 0.45,
+    "confluence": 4,
+    "factors": [
+      "htf_downtrend",
+      "near_8ma",
+      "countertrend_reversal",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 1560.6885,
+    "traded": false,
+    "instance": "ETH/USD|bearish_inside_bar|2026-12-19T01:45:00Z",
+    "exit_plpc": -35.74,
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "ETH/USD",
+    "pattern": "bearish_pin_bar",
+    "strength": 1.0,
+    "confluence": 4,
+    "factors": [
+      "htf_downtrend",
+      "near_8ma",
+      "countertrend_reversal",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 1563.7665,
+    "traded": false,
+    "instance": "ETH/USD|bearish_pin_bar|2026-12-19T02:15:00Z",
+    "exit_plpc": -35.74,
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "ETH/USD",
+    "pattern": "bearish_engulfing",
+    "strength": 0.2,
+    "confluence": 4,
+    "factors": [
+      "htf_downtrend",
+      "near_8ma",
+      "countertrend_reversal",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 1563.7665,
+    "traded": false,
+    "instance": "ETH/USD|bearish_engulfing|2026-12-19T02:15:00Z",
+    "exit_plpc": -35.74,
+    "skipped": "no_position"
   }
 ]
