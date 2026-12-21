@@ -805,5 +805,25 @@
     "traded": false,
     "instance": "MSFT|bullish_pin_bar|2026-12-21T20:45:00Z",
     "skipped": "market_closed"
+  },
+  {
+    "symbol": "SPY",
+    "pattern": "bearish_inside_bar",
+    "strength": 0.85,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "countertrend_reversal",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 731.93,
+    "traded": false,
+    "instance": "SPY|bearish_inside_bar|2026-12-21T21:00:00Z",
+    "skipped": "no_position"
   }
 ]
