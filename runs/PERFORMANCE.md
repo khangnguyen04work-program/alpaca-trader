@@ -1,6 +1,6 @@
 # Cumulative Performance — auto-maintained
 
-_Updated 2026-12-25 18:54 · closed round trips only (FIFO realized P&L, ET trading days)_
+_Updated 2026-12-25 19:33 · closed round trips only (FIFO realized P&L, ET trading days)_
 
 **In plain terms:** 314 trades closed; 127 made money (40.4%). Net result: -206.98 dollars after 32.59 in fees. On average each trade lost $0.66. For every $1 lost, it made $0.814. Split: 267 stock trades and 47 crypto trades (crypto pays ~0.25%/side in fees; stocks are commission-free). A verdict needs at least a week of trades — read the trend, not a single day.
 
