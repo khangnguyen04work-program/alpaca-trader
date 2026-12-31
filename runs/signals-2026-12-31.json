@@ -850,5 +850,202 @@
     "rrr": 0.63,
     "qty": "3",
     "error": "order_failed"
+  },
+  {
+    "symbol": "NVDA",
+    "pattern": "bearish_pin_bar",
+    "strength": 1.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "countertrend_reversal",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 134.125,
+    "traded": false,
+    "instance": "NVDA|bearish_pin_bar|2026-12-31T19:15:00Z",
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "NVDA",
+    "pattern": "morning_star",
+    "strength": 2.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 134.545,
+    "traded": true,
+    "instance": "NVDA|morning_star|2026-12-31T19:45:00Z",
+    "confidence_mult": 3.0,
+    "risk_amount": 461.53,
+    "rrr": 0.73,
+    "qty": "3",
+    "order_id": "570beb60-921f-438c-868f-e9f590e44150",
+    "order_status": "pending_new"
+  },
+  {
+    "symbol": "TSLA",
+    "pattern": "bearish_inside_bar",
+    "strength": 0.86,
+    "confluence": 4,
+    "factors": [
+      "near_support_resistance",
+      "near_8ma",
+      "countertrend_reversal",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "ranging",
+    "regime": "ranging",
+    "price": 387.225,
+    "traded": false,
+    "instance": "TSLA|bearish_inside_bar|2026-12-31T19:15:00Z",
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "TSLA",
+    "pattern": "morning_star",
+    "strength": 2.0,
+    "confluence": 4,
+    "factors": [
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "ranging",
+    "regime": "ranging",
+    "price": 389.35,
+    "traded": true,
+    "instance": "TSLA|morning_star|2026-12-31T19:45:00Z",
+    "confidence_mult": 3.0,
+    "risk_amount": 461.53,
+    "rrr": 0.69,
+    "qty": "1",
+    "order_id": "5d5108fa-6e2d-490b-aad9-f872e42f1f61",
+    "order_status": "pending_new"
+  },
+  {
+    "symbol": "AAPL",
+    "pattern": "morning_star",
+    "strength": 2.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 337.34,
+    "traded": true,
+    "instance": "AAPL|morning_star|2026-12-31T20:00:00Z",
+    "confidence_mult": 3.0,
+    "risk_amount": 461.53,
+    "rrr": 0.64,
+    "qty": "1",
+    "order_id": "a0a6dba6-e36e-4061-a0bd-6dc78b3e4695",
+    "order_status": "pending_new"
+  },
+  {
+    "symbol": "AAPL",
+    "pattern": "bearish_pin_bar",
+    "strength": 1.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 337.29,
+    "traded": false,
+    "instance": "AAPL|bearish_pin_bar|2026-12-31T20:15:00Z",
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "GOOG",
+    "pattern": "bearish_inside_bar",
+    "strength": 0.66,
+    "confluence": 4,
+    "factors": [
+      "near_support_resistance",
+      "near_8ma",
+      "countertrend_reversal",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "ranging",
+    "regime": "ranging",
+    "price": 276.13,
+    "traded": false,
+    "instance": "GOOG|bearish_inside_bar|2026-12-31T19:30:00Z",
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "MSFT",
+    "pattern": "bearish_inside_bar",
+    "strength": 0.39,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "countertrend_reversal",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 454.995,
+    "traded": false,
+    "instance": "MSFT|bearish_inside_bar|2026-12-31T19:15:00Z",
+    "skipped": "no_position"
+  },
+  {
+    "symbol": "MSFT",
+    "pattern": "morning_star",
+    "strength": 2.0,
+    "confluence": 5,
+    "factors": [
+      "htf_downtrend",
+      "near_support_resistance",
+      "near_8ma",
+      "trend_aligned",
+      "touching_upper_band"
+    ],
+    "trend_dir": "uptrend",
+    "htf_trend": "downtrend",
+    "regime": "trending",
+    "price": 455.925,
+    "traded": true,
+    "instance": "MSFT|morning_star|2026-12-31T19:45:00Z",
+    "confidence_mult": 3.0,
+    "risk_amount": 362.38,
+    "rrr": 0.75,
+    "qty": "1",
+    "order_id": "6b668bb7-5471-43f9-914d-493baaa23232",
+    "order_status": "pending_new"
   }
 ]
